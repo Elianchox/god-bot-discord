@@ -8,4 +8,5 @@ export const config = {
   adminUserId: process.env.ADMIN_USER || '',
   generalChanelId: process.env.GENERAL_CHANNEL_ID || '',
   welcomeImage: process.env.WELCOME_IMAGE || '',
+  env: process.env.ENV || 'PROD',
 };
